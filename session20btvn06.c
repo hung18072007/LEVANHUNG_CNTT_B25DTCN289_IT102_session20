@@ -29,7 +29,6 @@ int main(){
 	if (n < 50) {
         printf("\nMoi ban nhap thong tin sinh vien can them:\n");
         class[n].id = n + 1;
-        getchar();
         printf("Moi ban nhap ten cua hoc sinh:\n");
         fgets(class[n].name, sizeof(class[n].name), stdin);
         class[n].name[strcspn(class[n].name, "\n")] = '\0';
@@ -53,3 +52,4 @@ int main(){
 		printf("____________________________________________\n");
 	}
 }
+
